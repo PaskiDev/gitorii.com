@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+	<url>
+		<loc>https://gitorii.com</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/getting-started</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/getting-started" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/getting-started" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/getting-started" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/getting-started" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/getting-started</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/getting-started" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/getting-started" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/getting-started" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/getting-started" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/getting-started</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/getting-started" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/getting-started" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/getting-started" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/getting-started" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/commands</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/commands" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/commands" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/commands" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/commands" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/commands</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/commands" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/commands" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/commands" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/commands" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/commands</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/commands" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/commands" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/commands" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/commands" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/history</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/history" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/history" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/history" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/history" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/history</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/history" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/history" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/history" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/history" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/history</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/history" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/history" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/history" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/history" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/snapshots</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/snapshots" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/snapshots" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/snapshots" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/snapshots" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/snapshots</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/snapshots" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/snapshots" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/snapshots" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/snapshots" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/snapshots</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/snapshots" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/snapshots" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/snapshots" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/snapshots" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/scanner</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/scanner" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/scanner" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/scanner" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/scanner" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/scanner</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/scanner" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/scanner" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/scanner" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/scanner" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/scanner</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/scanner" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/scanner" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/scanner" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/scanner" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/platforms</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/platforms" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/platforms" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/platforms" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/platforms" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/platforms</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/platforms" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/platforms" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/platforms" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/platforms" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/platforms</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/platforms" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/platforms" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/platforms" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/platforms" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/workspaces</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/workspaces" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/workspaces" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/workspaces" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/workspaces" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/workspaces</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/workspaces" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/workspaces" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/workspaces" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/workspaces" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/workspaces</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/workspaces" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/workspaces" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/workspaces" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/workspaces" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/tui</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/tui" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/tui" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/tui" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/tui" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/tui</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/tui" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/tui" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/tui" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/tui" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/tui</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/tui" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/tui" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/tui" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/tui" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/config-and-auth</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/config-and-auth" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/config-and-auth" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/config-and-auth" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/config-and-auth" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/config-and-auth</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/config-and-auth" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/config-and-auth" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/config-and-auth" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/config-and-auth" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/config-and-auth</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/config-and-auth" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/config-and-auth" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/config-and-auth" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/config-and-auth" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/docs/ci</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/ci" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/ci" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/ci" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/ci" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/docs/ci</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/ci" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/ci" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/ci" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/ci" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/docs/ci</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/docs/ci" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/docs/ci" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/docs/ci" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/docs/ci" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/vs</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/vs" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/vs" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/vs" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/vs" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/vs</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/vs" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/vs" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/vs" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/vs" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/vs</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/vs" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/vs" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/vs" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/vs" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/roadmap</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/roadmap" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/roadmap" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/roadmap" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/roadmap" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/roadmap</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/roadmap" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/roadmap" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/roadmap" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/roadmap" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/roadmap</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/roadmap" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/roadmap" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/roadmap" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/roadmap" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/changelog</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/changelog" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/changelog" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/changelog" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/changelog" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/changelog</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/changelog" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/changelog" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/changelog" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/changelog" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/changelog</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/changelog" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/changelog" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/changelog" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/changelog" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/legal</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/legal" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/legal" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/legal" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/legal" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/legal</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/legal" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/legal" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/legal" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/legal" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/legal</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/legal" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/legal" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/legal" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/legal" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/privacy</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/privacy" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/privacy" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/privacy" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/privacy" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/privacy</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/privacy" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/privacy" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/privacy" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/privacy" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/privacy</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/privacy" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/privacy" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/privacy" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/privacy" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log/rewriting-history-safely</loc>
+		<lastmod>2026-08-09</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/rewriting-history-safely" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/rewriting-history-safely" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/rewriting-history-safely" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/rewriting-history-safely" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log/rewriting-history-safely</loc>
+		<lastmod>2026-08-09</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/rewriting-history-safely" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/rewriting-history-safely" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/rewriting-history-safely" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/rewriting-history-safely" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log/rewriting-history-safely</loc>
+		<lastmod>2026-08-09</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/rewriting-history-safely" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/rewriting-history-safely" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/rewriting-history-safely" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/rewriting-history-safely" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log/the-amend-that-ate-your-dates</loc>
+		<lastmod>2026-06-14</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/the-amend-that-ate-your-dates" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/the-amend-that-ate-your-dates" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/the-amend-that-ate-your-dates" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/the-amend-that-ate-your-dates" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log/the-amend-that-ate-your-dates</loc>
+		<lastmod>2026-06-14</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/the-amend-that-ate-your-dates" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/the-amend-that-ate-your-dates" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/the-amend-that-ate-your-dates" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/the-amend-that-ate-your-dates" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log/the-amend-that-ate-your-dates</loc>
+		<lastmod>2026-06-14</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/the-amend-that-ate-your-dates" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/the-amend-that-ate-your-dates" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/the-amend-that-ate-your-dates" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/the-amend-that-ate-your-dates" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log/splitting-the-library-out</loc>
+		<lastmod>2026-06-05</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/splitting-the-library-out" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/splitting-the-library-out" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/splitting-the-library-out" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/splitting-the-library-out" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log/splitting-the-library-out</loc>
+		<lastmod>2026-06-05</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/splitting-the-library-out" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/splitting-the-library-out" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/splitting-the-library-out" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/splitting-the-library-out" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log/splitting-the-library-out</loc>
+		<lastmod>2026-06-05</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/splitting-the-library-out" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/splitting-the-library-out" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/splitting-the-library-out" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/splitting-the-library-out" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log/pure-rust-transports</loc>
+		<lastmod>2026-05-31</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/pure-rust-transports" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/pure-rust-transports" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/pure-rust-transports" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/pure-rust-transports" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log/pure-rust-transports</loc>
+		<lastmod>2026-05-31</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/pure-rust-transports" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/pure-rust-transports" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/pure-rust-transports" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/pure-rust-transports" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log/pure-rust-transports</loc>
+		<lastmod>2026-05-31</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/pure-rust-transports" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/pure-rust-transports" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/pure-rust-transports" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/pure-rust-transports" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log/seven-platform-clients</loc>
+		<lastmod>2026-05-25</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/seven-platform-clients" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/seven-platform-clients" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/seven-platform-clients" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/seven-platform-clients" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log/seven-platform-clients</loc>
+		<lastmod>2026-05-25</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/seven-platform-clients" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/seven-platform-clients" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/seven-platform-clients" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/seven-platform-clients" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log/seven-platform-clients</loc>
+		<lastmod>2026-05-25</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/seven-platform-clients" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/seven-platform-clients" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/seven-platform-clients" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/seven-platform-clients" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log/secret-scanning-before-the-commit</loc>
+		<lastmod>2026-04-19</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/secret-scanning-before-the-commit" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/secret-scanning-before-the-commit" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/secret-scanning-before-the-commit" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/secret-scanning-before-the-commit" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log/secret-scanning-before-the-commit</loc>
+		<lastmod>2026-04-19</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/secret-scanning-before-the-commit" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/secret-scanning-before-the-commit" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/secret-scanning-before-the-commit" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/secret-scanning-before-the-commit" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log/secret-scanning-before-the-commit</loc>
+		<lastmod>2026-04-19</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/secret-scanning-before-the-commit" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/secret-scanning-before-the-commit" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/secret-scanning-before-the-commit" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/secret-scanning-before-the-commit" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log/snapshots-the-safety-net</loc>
+		<lastmod>2026-04-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/snapshots-the-safety-net" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/snapshots-the-safety-net" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/snapshots-the-safety-net" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/snapshots-the-safety-net" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log/snapshots-the-safety-net</loc>
+		<lastmod>2026-04-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/snapshots-the-safety-net" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/snapshots-the-safety-net" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/snapshots-the-safety-net" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/snapshots-the-safety-net" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log/snapshots-the-safety-net</loc>
+		<lastmod>2026-04-17</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/snapshots-the-safety-net" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/snapshots-the-safety-net" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/snapshots-the-safety-net" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/snapshots-the-safety-net" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log/multi-platform-mirrors</loc>
+		<lastmod>2026-04-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/multi-platform-mirrors" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/multi-platform-mirrors" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/multi-platform-mirrors" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/multi-platform-mirrors" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log/multi-platform-mirrors</loc>
+		<lastmod>2026-04-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/multi-platform-mirrors" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/multi-platform-mirrors" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/multi-platform-mirrors" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/multi-platform-mirrors" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log/multi-platform-mirrors</loc>
+		<lastmod>2026-04-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/multi-platform-mirrors" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/multi-platform-mirrors" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/multi-platform-mirrors" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/multi-platform-mirrors" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/log/introducing-gitorii</loc>
+		<lastmod>2026-04-13</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/introducing-gitorii" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/introducing-gitorii" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/introducing-gitorii" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/introducing-gitorii" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/es/log/introducing-gitorii</loc>
+		<lastmod>2026-04-13</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/introducing-gitorii" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/introducing-gitorii" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/introducing-gitorii" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/introducing-gitorii" />
+	</url>
+	<url>
+		<loc>https://gitorii.com/ca/log/introducing-gitorii</loc>
+		<lastmod>2026-04-13</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://gitorii.com/log/introducing-gitorii" />
+		<xhtml:link rel="alternate" hreflang="es" href="https://gitorii.com/es/log/introducing-gitorii" />
+		<xhtml:link rel="alternate" hreflang="ca" href="https://gitorii.com/ca/log/introducing-gitorii" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://gitorii.com/log/introducing-gitorii" />
+	</url>
+</urlset>

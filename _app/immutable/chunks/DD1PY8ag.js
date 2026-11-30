@@ -1,0 +1,1 @@
+function e(e){let t=/^(\d{4})-(\d{2})-(\d{2})/.exec(e);return t?`${t[3]}-${t[2]}-${t[1]}`:e}function t(e){let t=/^(\d{4}-\d{2}-\d{2})/.exec(e);return t?t[1]:``}export{t as n,e as t};

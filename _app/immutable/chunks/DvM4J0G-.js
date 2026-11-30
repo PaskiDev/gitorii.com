@@ -1,0 +1,1 @@
+function e(e,t,n){let r=e[t];return typeof r==`string`&&r.length>0?r:n===void 0?t.split(`.`).pop()??t:n}var t=`Pasqual Peñalver`,n=`https://paski.dev`;function r(e,t){let n=e.indexOf(t);return n===-1?null:{before:e.slice(0,n),match:t,after:e.slice(n+t.length)}}export{e as i,n,r,t};

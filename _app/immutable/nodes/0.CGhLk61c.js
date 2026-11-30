@@ -1,0 +1,1 @@
+import{G as e,K as t,L as n,S as r,h as i,x as a}from"../chunks/CPLmx81L.js";import{t as o}from"../chunks/DkJ_gNY6.js";import"../chunks/CP97kCR3.js";import{n as s}from"../chunks/CSKN8rxL.js";function c(c,l){t(l,!0),o(e=>{s.current&&e.to?.url&&!e.willUnload&&(e.cancel(),location.href=e.to.url.href)});var u=r();i(n(u),()=>l.children),a(c,u),e()}export{c as component};
